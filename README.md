@@ -36,7 +36,7 @@ This project implements a multi-agent system consisting of:
 
 1. Clone the repository:
 ```powershell
-git clone https://github.com/0Xuser100/multi-agent-AI-assistant-built-with-the-Phidata-framework.git
+git clone https://github.com/mahmoud-abdelhamid-ai/multi-agent-AI-assistant-built-with-the-Phidata-framework.git
 cd multi-agent-AI-assistant-built-with-the-Phidata-framework
 ```
 
